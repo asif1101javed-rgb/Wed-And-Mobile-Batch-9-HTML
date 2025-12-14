@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       
+    </style>
+</head>
+
+<body bgcolor="orange">
+    <center>
+        <h1 style="background-color: darkred; color: orange;" >User Login Form
+        </h1>
+        <fieldset style="width: 300px">
+            <legend align="center">USER PERSONAL INFORMATION</legend>
+    <form action="success.html" method="post">
+        <input bgcolor="gray"
+        type="text" 
+        minlength="5" 
+        maxlength="10" 
+        placeholder="Enter Your Name" 
+        size="50" 
+        required
+        name="UserName"
+        >
+
+        <br><br>
+        <input 
+        type="email" 
+        name="UserPassword"
+        placeholder="Enter Your Email" 
+        size="50" 
+        required
+        >
+         
+        <br><br>
+        <input 
+        type="password" 
+        name="UserPassword"
+        minlength="5" 
+        maxlength="20" 
+        placeholder="Enter Your password" 
+        size="50" 
+        required
+        >
+        <br><br>
+        <input style="width: 360px;"
+        type="number"
+        name="UserNumber" 
+        placeholder="Enter Your Number" 
+        required
+        style="width: 150px;"
+        >
+        <br><br>
+
+        Gender : 
+        <input 
+        id="Male"
+        type="radio" 
+        name="gender" 
+        value="Male" 
+        required 
+        >
+        <label for="Male">Male</label>
+
+        <input 
+        id="Female"
+        type="radio" 
+        name="gender" 
+        value="Female" 
+        required>
+        <label for="Female">Female</label>
+        <br><br>
+
+        Hobbies :
+        <input type="checkbox" value="Cricket" name="hobby1" id="Cricket">
+        <label for="Cricket">Cricket</label>
+        <input type="checkbox" value="Coding" name="hobby2" id="Coding">
+        <label for="Coding">Coding</label>
+        <input type="checkbox" value="Facebook Scrolling" name="hobby3" id="Facebook Scrolling">
+        <label for="Facebook Scrolling">Facebook Scrolling</label>
+
+        <br><br>
+        <!-- inline = get 100% width
+        outline = get only text width -->
+
+        <select name="" id="">
+           <option value="Select Country" disabled selected >Select Country</option>
+            <option value="">Pakistan</option>
+            <option value="">India</option>
+            <option value="">China</option>
+        </select>
+
+        <select name="" id="" multiple size="1">
+           <option value="Select Course" disabled>Select Course</option>
+            <option value="Web & Mobile">Web & Mobile</option>
+            <option value="Ui/Ux">Ui/Ux</option>
+            <option value="AI">AI</option>
+            <option value="DG">DG</option>
+            <option value="GD">GD</option>
+        </select>
+       
+        <br><br>
+        Comments :
+        <textarea name="" id="" rows="10" cols="20" accept=""></textarea>
+        
+
+        <br><br>
+        <input type="file" accept="images/*">
+        <br><br>
+
+        <input 
+        type="submit" 
+        value="LOGIN">
+        
+       </fieldset>
+    </form>
+    </center>
+
+</body>
+
+</html>
